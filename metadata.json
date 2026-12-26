@@ -1,0 +1,6 @@
+{
+  "name": "AKILLI ZEKA",
+  "description": "5–10 yaş arası çocuklar için 3D konuşan robot Zeki, 14 kategoride 1.000 özgün oyun, 15 gelişim alanı analizi, kişiselleştirilmiş günlük program, veli paneli ve PDF raporlama sunan çevrimdışı öncelikli eğitim platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

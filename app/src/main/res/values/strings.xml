@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AKILLI ZEKA</string>
+    <string name="nav_home">Ana Menü</string>
+    <string name="nav_catalog">Oyunlar</string>
+    <string name="nav_explore">Keşfet</string>
+    <string name="nav_parent">Veli</string>
+    <string name="nav_perf">Motor</string>
+    <string name="nav_tests">Varlıklar</string>
+    <string name="hero_subtitle">3D Çocuk Gelişim Platformu</string>
+    <string name="hero_resume">Son Oyuna Devam Et</string>
+    <string name="hero_quick_play">Hızlı Başla</string>
+    <string name="worlds_section_title">14 Oyun Kategorisi (1.000 Oyun)</string>
+    <string name="catalog_search_hint">Oyun no veya konu ara (1–1000)</string>
+    <string name="cd_zeki_robot">Zeki 3D eğitim robotu</string>
+    <string name="cd_back">Geri dön</string>
+</resources>
